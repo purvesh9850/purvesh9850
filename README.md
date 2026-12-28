@@ -8,9 +8,9 @@
 
 <br />
 
-[https://komarev.com/ghpvc/?username=purvesh9850&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS]
-[https://img.shields.io/github/followers/purvesh9850?style=for-the-badge&color=0EA5E9&logo=github]
-[https://img.shields.io/badge/Repositories-5-10B981?style=for-the-badge&logo=git&logoColor=white]
+<img src="https://komarev.com/ghpvc/?username=purvesh9850&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="" />
+<img src="https://img.shields.io/github/followers/purvesh9850?style=for-the-badge&color=0EA5E9&logo=github" alt="" />
+<img src="https://img.shields.io/badge/Repositories-5-10B981?style=for-the-badge&logo=git&logoColor=white" alt="" />
 
 </div>
 
@@ -25,13 +25,13 @@
 
 <div align="center">
 
-[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white]
-[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white]
-[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000]
-[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]
-[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white]
-[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]
-[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white]
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="" />
 
 </div>
 
