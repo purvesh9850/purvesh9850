@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Purvesh 👋
 
-<!--
-**purvesh9850/purvesh9850** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just getting started with GitHub and building small, practical projects to learn **web development** and **Python**.
 
-Here are some ideas to get you started:
+## Featured Projects
+- **[simple-todo-list](https://github.com/purvesh9850/simple-todo-list)** — A clean HTML/CSS/JS To-Do List app that saves tasks in your browser.
+- **[simple-expense-tracker](https://github.com/purvesh9850/simple-expense-tracker)** — A simple expense tracker with a running total in ₹.
+- **[pomodoro-focus-timer](https://github.com/purvesh9850/pomodoro-focus-timer)** — A 25-minute focus / 5-minute break Pomodoro timer web app.
+- **[python-password-generator](https://github.com/purvesh9850/python-password-generator)** — A Python CLI tool for generating strong random passwords.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- HTML, CSS & JavaScript
+- Python
+- Git & GitHub
