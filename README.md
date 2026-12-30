@@ -44,6 +44,15 @@
 | **[⏱️ Pomodoro Focus Timer](https://github.com/purvesh9850/pomodoro-focus-timer)** | Minimalist productivity timer with 25-min focus sessions and 5-min break mode switching. | `HTML` `CSS` `JS` |
 | **[🔐 Python Password Generator](https://github.com/purvesh9850/python-password-generator)** | CLI utility using `secrets` to generate cryptographically strong random passwords. | `Python` |
 
+## ⚙️ Featured Mechanical Engineering Projects
+
+Engineering design, CAD modeling, and simulation projects built with **Mechanical Engineering** fundamentals, **SolidWorks**, **ANSYS**, and **Python**.
+
+| Project | Description | Focus & Tools |
+| :--- | :--- | :---: |
+| **[🔩 mechanical-scissor-jack-analysis](https://github.com/purvesh9850/mechanical-scissor-jack-analysis)** | 1.5-Tonne Automotive Mechanical Scissor Jack: Kinematics, Tr24×5 Power Screw Torque, Self-Locking, Von Mises Stress, Euler Buckling Analysis & Parametric 3D STL CAD Model. | `SolidWorks` `ANSYS` `Python` |
+| **[🛞 disc-brake-rotor-analysis](https://github.com/purvesh9850/disc-brake-rotor-analysis)** | 300 mm Automotive Disc Brake Rotor: Thermal-Structural Analysis, Solid vs. 24-Vane Ventilated Material Comparison & Parametric 3D STL CAD Models. | `SolidWorks` `ANSYS` `Python` |
+
 ## 📊 GitHub Analytics
 
 <div align="center">
