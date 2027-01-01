@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:2563EB&height=210&section=header&text=Purvesh&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Web%20Apps%20%26%20Python%20Tools&descAlignY=62&descSize=18" alt="Header Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:2563EB&height=210&section=header&text=Purvesh&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Web%20Apps%20%26%20Python%20Tools&descAlignY=62&descSize=18" alt="" />
 
 <a href="https://github.com/purvesh9850">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Clean+Web+Apps+%26+Python+Tools;Turning+Simple+Ideas+Into+Working+Code;Learning+Something+New+Every+Single+Day" alt="Typing Animation" />
